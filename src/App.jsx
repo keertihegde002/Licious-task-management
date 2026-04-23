@@ -4,14 +4,24 @@ import TaskForm from "./components/TaskForm";
 import TaskList from "./components/TaskList";
 
 function App() {
-  const [count, setCount] = useState(0);
+  const [tasks, setTasks] = useState([]);
+
+  const addTask = (newTask) => {
+    const taskWithMeta = {
+      ...newTask,
+      id: Date.now(),
+      status: "Pending",
+    };
+
+    setTasks((prev) => [...prev, taskWithMeta]);
+  };
 
   return (
-    <>
+    <div>
       <Header />
-      <TaskForm />
-      <TaskList />
-    </>
+      <TaskForm onAddTask={addTask} />
+      <TaskList tasks={tasks} />
+    </div>
   );
 }
 
