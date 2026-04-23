@@ -82,7 +82,7 @@ src/
 1. Clone the repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/keertihegde002/Licious-task-management
 cd task-dashboard
 Install dependencies
 npm install
