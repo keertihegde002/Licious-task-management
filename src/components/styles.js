@@ -39,3 +39,14 @@ export const Button = styled.button`
     background-color: #5a4bd6;
   }
 `;
+
+export const Field = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+`;
+
+export const Label = styled.label`
+  font-size: 14px;
+  font-weight: 500;
+`;
