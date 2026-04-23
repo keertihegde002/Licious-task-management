@@ -1,3 +1,4 @@
+import styled from "styled-components";
 export default function Header({
   search,
   setSearch,
@@ -24,24 +25,49 @@ export default function Header({
         onChange={(e) => setSearch(e.target.value)}
       />
 
-      <select
-        value={statusFilter}
-        onChange={(e) => setStatusFilter(e.target.value)}
-      >
-        <option>All</option>
-        <option>Pending</option>
-        <option>Completed</option>
-      </select>
+      <FilterGroup>
+        <div>
+          <Label>Status</Label>
+          <select
+            value={statusFilter}
+            onChange={(e) => setStatusFilter(e.target.value)}
+          >
+            <option value="All">All Tasks</option>
+            <option value="Pending">Pending Tasks</option>
+            <option value="Completed">Completed Tasks</option>
+          </select>
+        </div>
 
-      <select
-        value={priorityFilter}
-        onChange={(e) => setPriorityFilter(e.target.value)}
-      >
-        <option>All</option>
-        <option>Low</option>
-        <option>Medium</option>
-        <option>High</option>
-      </select>
+        <div>
+          <Label>Priority</Label>
+          <select
+            value={priorityFilter}
+            onChange={(e) => setPriorityFilter(e.target.value)}
+          >
+            <option value="All">All Priorities</option>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+        </div>
+      </FilterGroup>
     </div>
   );
 }
+
+const FilterGroup = styled.div`
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+
+  div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+`;
+
+const Label = styled.label`
+  font-size: 13px;
+  font-weight: 500;
+`;
