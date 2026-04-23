@@ -1,12 +1,19 @@
+import styled from "styled-components";
 import TaskItem from "./TaskItem";
 
-export default function TaskList({ tasks, onDelete, onToggle, onUpdate }) {
+export default function TaskList({
+  tasks,
+  onDelete,
+  onToggle,
+  onUpdate,
+  onEdit,
+}) {
   if (tasks.length === 0) {
-    return <p style={{ textAlign: "center" }}>No tasks yet</p>;
+    return <Empty>No tasks yet</Empty>;
   }
 
   return (
-    <div>
+    <ListContainer>
       {tasks.map((task) => (
         <TaskItem
           key={task.id}
@@ -14,8 +21,20 @@ export default function TaskList({ tasks, onDelete, onToggle, onUpdate }) {
           onDelete={onDelete}
           onToggle={onToggle}
           onUpdate={onUpdate}
+          onEdit={onEdit}
         />
       ))}
-    </div>
+    </ListContainer>
   );
 }
+
+const ListContainer = styled.div`
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+`;
+
+const Empty = styled.p`
+  text-align: center;
+  color: #888;
+`;

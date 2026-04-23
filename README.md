@@ -1,16 +1,91 @@
-# React + Vite
+# 📝 Task Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Task Management Dashboard built using React.  
+It allows users to create, manage, and track tasks efficiently with a clean and intuitive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### ✅ Core Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Create tasks with:
+  - Title
+  - Description
+  - Priority (Low / Medium / High)
+  - Due Date
+- View tasks in a structured list
+- Edit tasks using a modal interface
+- Delete tasks with confirmation
+- Mark tasks as Completed / Pending
+- Visual status indicators (strike-through, opacity)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🔍 Search & Filters
+
+- Search tasks by title or description
+- Filter by:
+  1. Status (All / Pending / Completed)
+  2. Priority (Low / Medium / High)
+
+---
+
+### 📊 Dashboard Insights
+
+- Total Tasks count
+- Pending Tasks count
+- Completed Tasks count
+
+---
+
+### 💾 Persistence
+
+- Data stored in browser `localStorage`
+- Tasks persist after page refresh
+
+---
+
+### 📱 Responsive Design
+
+- Works across:
+  - Desktop
+  - Tablet
+  - Mobile devices
+
+---
+
+## 🛠️ Tech Stack
+
+- React (Functional Components + Hooks)
+- Styled Components (CSS-in-JS)
+- JavaScript (ES6+)
+
+---
+
+## 📂 Project Structure
+
+src/
+├── components/
+│ ├── Header.jsx
+│ ├── TaskForm.jsx
+│ ├── TaskList.jsx
+│ ├── TaskItem.jsx
+│ └── EditModal.jsx
+├── App.jsx
+└── main.jsx
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository
+
+```bash
+git clone <your-repo-url>
+cd task-dashboard
+Install dependencies
+npm install
+Run the development server
+npm run dev
+```

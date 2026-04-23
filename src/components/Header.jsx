@@ -11,7 +11,7 @@ export default function Header({
   pendingTasks,
 }) {
   return (
-    <div>
+    <HeaderContainer>
       <h2>Task Dashboard</h2>
 
       <p>
@@ -51,7 +51,7 @@ export default function Header({
           </select>
         </div>
       </FilterGroup>
-    </div>
+    </HeaderContainer>
   );
 }
 
@@ -70,4 +70,15 @@ const FilterGroup = styled.div`
 const Label = styled.label`
   font-size: 13px;
   font-weight: 500;
+`;
+
+const HeaderContainer = styled.div`
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 `;
